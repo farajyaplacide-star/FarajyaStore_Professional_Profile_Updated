@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Farajya.Store | Movies &amp; Series</title>
+
+    <!-- Website CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Supabase Library -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"
+        defer>
+    </script>
+
+    <script src="js/supabase-client.js" defer></script>
+    <!-- Website JavaScript -->
+    <script src="js/scripts.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <a class="nav-brand" href="#" aria-label="Farajya Store home">
+            <img src="assets/farajya-store-logo.webp"
+                 alt="Farajya Store Cinema">
+        </a>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#latest-movies">Movies</a>
+            <a href="#latest-series">Series</a>
+            <a href="#categories">Categories</a>
+            <a href="#social-media">Social Media</a>
+            <a href="profile.html">Profile</a>
+        </div>
+
+        <input
+            class="search-box"
+            type="search"
+            placeholder="Search movies &amp; series..."
+            aria-label="Search movies and series">
+
+    </nav>
+
+    <!-- WELCOME SECTION -->
+    <section class="hero">
+
+        <img
+            class="hero-logo"
+            src="assets/farajya-store-logo.webp"
+            alt="Farajya Store Cinema">
+
+        <h1>
+            <span class="slide-text">
+                <span class="w-download">Download</span>
+                <span class="w-free">Free</span>
+                <span class="w-movies">Movies</span>
+                <span class="w-amp">&amp;</span>
+                <span class="w-series">Series</span>
+            </span>
+        </h1>
+
+        <a class="hero-link" href="#latest-series">
+            Explore Series
+        </a>
+
+    </section>
+
+    <!-- LATEST MOVIES -->
+    <div class="header" id="latest-movies">
+        <h2>Latest Movies</h2>
+        <a href="#latest-movies" class="view-all">View All →</a>
+    </div>
+
+    <div class="series-grid movies-grid" id="movies-grid">
+        <!-- Movies loaded automatically from Supabase -->
+    </div>
+
+    <p
+        class="search-status"
+        id="movies-status"
+        role="status"
+        aria-live="polite">
+        Loading movies...
+    </p>
+
+    <!-- LATEST SERIES -->
+    <div class="header" id="latest-series">
+        <h2>Latest Series</h2>
+        <a href="#latest-series" class="view-all">View All →</a>
+    </div>
+
+    <div class="series-grid" id="series-grid">
+        <!-- Series loaded automatically from Supabase -->
+    </div>
+
+    <p
+        class="search-status"
+        id="series-status"
+        role="status"
+        aria-live="polite">
+        Loading series...
+    </p>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="contact">
+
+       
+
+        <!-- FOOTER COLUMNS -->
+        <div class="footer-columns">
+             <!-- CONTACT INFORMATION -->
+        <div class="footer-contact" id="support">
+
+            <h3>Support &amp; Contact Us</h3>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:farajyaplacide@gmail.com">
+                    farajyaplacide@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Phone / WhatsApp:</strong>
+                <a href="https://wa.me/250792495327">
+                    +250 792 495 327
+                </a>
+            </p>
+
+            <p>
+                <strong>Location:</strong> Kayonza, Rwanda
+            </p>
+
+        </div>
+
+            <!-- ABOUT -->
+            <div class="footer-column">
+
+                <h3>About</h3>
+
+                <a href="#contact">About Us</a>
+                <a href="#support">Contact</a>
+                <a href="#careers">Careers</a>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+                <a href="#latest-movies">Movies</a>
+                <a href="#latest-series">Series</a>
+
+            </div>
+
+        </div>
+
+        <!-- ACCOUNT ACTIONS -->
+        <div class="footer-account-actions" id="footerAccountActions">
+            <button
+                type="button"
+                id="signOutButton"
+                class="sign-out-button"
+                hidden>
+                Sign out
+            </button>
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+            <p>© 2026 farajya.store. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

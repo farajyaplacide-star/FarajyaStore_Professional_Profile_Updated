@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07132b">
+  <title>My Profile | Farajya.Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/supabase-client.js" defer></script>
+  <script src="js/profile.js" defer></script>
+</head>
+<body class="profile-page">
+  <main class="professional-profile">
+    <a href="index.html" class="profile-back-link"><span aria-hidden="true">←</span> Back to Farajya.Store</a>
+
+    <header class="profile-page-header">
+      <img src="assets/farajya-store-logo.webp" alt="Farajya.Store logo" class="profile-brand-logo">
+      <h1>My Profile</h1>
+      <p>Manage your personal account and preferences.</p>
+    </header>
+
+    <section class="profile-identity-card" aria-label="Your account overview">
+      <div class="profile-avatar-wrap">
+        <img id="avatarPreview" class="profile-avatar-image" src="" alt="Your profile picture" hidden>
+        <div id="avatarFallback" class="profile-avatar-fallback" aria-label="Default profile picture">👤</div>
+      </div>
+      <h2 id="displayUsername">Loading profile…</h2>
+      <p class="profile-email" id="profileEmail"></p>
+      <span class="profile-active-status"><span></span> Signed in</span>
+      <p class="profile-member-since" id="joinDate"></p>
+    </section>
+
+    <section class="profile-panel">
+      <div class="profile-panel-heading">
+        <div><h3>Personal Information</h3><p>Keep your account details up to date.</p></div>
+        <span class="profile-panel-symbol" aria-hidden="true">✎</span>
+      </div>
+      <form id="profileForm">
+        <label for="editUsername">Username</label>
+        <input type="text" id="editUsername" maxlength="40" autocomplete="username" placeholder="Enter your username" required>
+        <label for="editEmail">Email address</label>
+        <input type="email" id="editEmail" autocomplete="email" placeholder="Enter your email address" required>
+        <button type="submit" class="profile-primary-button" id="saveProfileButton">Save Changes</button>
+      </form>
+    </section>
+
+    <section class="profile-panel">
+      <div class="profile-panel-heading">
+        <div><h3>Profile Picture</h3><p>Choose a photo that represents you.</p></div>
+        <span class="profile-panel-symbol" aria-hidden="true">▧</span>
+      </div>
+      <label for="avatarFile" class="profile-field-label">Choose an image</label>
+      <input type="file" id="avatarFile" accept="image/png,image/jpeg,image/webp">
+      <button type="button" class="profile-primary-button" id="uploadAvatarButton">Upload Picture</button>
+    </section>
+
+    <p id="profileMessage" class="profile-feedback" role="status" aria-live="polite"></p>
+
+    <footer class="profile-page-footer">
+      <div class="profile-security-copy">
+        <h3>Account Security</h3>
+        <p>For your security, always sign out when using a shared device.</p>
+      </div>
+      <button type="button" class="profile-logout-button" id="signOutButton"><span aria-hidden="true">↪</span> Sign Out</button>
+      <p class="profile-copyright">© 2026 Farajya.Store. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
