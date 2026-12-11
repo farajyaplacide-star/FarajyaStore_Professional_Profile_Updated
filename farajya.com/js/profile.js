@@ -29,7 +29,12 @@
       const session = sessionData?.session;
 
       if (!session?.user) {
-        window.location.replace("login.html?redirect=profile.html");
+        message("Please log in again.", true);
+
+        setTimeout(() => {
+          window.location.href = "login.html?redirect=profile.html";
+        }, 2000);
+
         return false;
       }
 
@@ -71,6 +76,14 @@
       }
       return true;
     }
+
+    client.auth.onAuthStateChange((event, session) => {
+      console.log("Auth event:", event);
+
+      if (event === "SIGNED_OUT") {
+        window.location.href = "login.html";
+      }
+    });
 
     try {
       const loaded = await loadProfile();
